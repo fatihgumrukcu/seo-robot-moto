@@ -1,30 +1,36 @@
+from src.ontology_rag import build_ontology_context
+
 def build_prompt(part_name: str, data: dict, part: dict) -> str:
 
-    semantic_terms = data.get("seo_semantic_cluster", [])
+    ontology_context = build_ontology_context(part)
 
-    semantic_list = "\n".join([f"- {term}" for term in semantic_terms])
+    semantic_terms = data.get("seo_semantic_cluster", [])
+    semantic_list = "\n".join([f"- {t}" for t in semantic_terms])
 
     return f"""
-Aşağıdaki motosiklet parçası için teknik ve SEO uyumlu bir açıklama yaz.
+{ontology_context}
+
+Aşağıdaki motosiklet parçası için teknik ve SEO uyumlu açıklama yaz.
 
 Parça: {part_name}
 Sistem: {part['system']}
 Domain: {part['domain']}
 
-Metin içinde aşağıdaki SEO terimlerini doğal ve anlamlı şekilde kullan:
+Metin içinde aşağıdaki SEO terimlerinin tamamını doğal ve anlamlı şekilde kullan:
 
 {semantic_list}
 
 Yazım Planı:
-1. Parçanın motosiklet üzerindeki genel rolünü açıkla
+
+1. Parçanın motosiklet üzerindeki rolünü açıkla
 2. Sistem içindeki işlevini detaylandır
 3. Sürüş sırasında maruz kaldığı mekanik etkileri anlat
 4. Parçanın sistem içindeki önemini değerlendir
 
 ZORUNLU KURALLAR:
 
-- Metin içinde yukarıdaki SEO terimlerinin tamamını kullan
-- 150 ile 220 kelime arasında yaz
+- Metinde yukarıdaki SEO terimlerinin tamamı geçmelidir
+- 160 ile 240 kelime arasında yaz
 - Türkçe yaz
 - Rakam kullanma
 - Teknik ölçü veya değer uydurma
