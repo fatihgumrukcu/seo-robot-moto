@@ -1,0 +1,2343 @@
+{
+    "meta": {
+      "ontology_version": "1.0",
+      "language": "tr",
+      "use_case": "seo_content_engine",
+      "structure_type": "hierarchical_domain_subsystem_part"
+    },
+    "domains": [
+      {
+        "domain_id": "safety_control_systems",
+        "domain_tr": "Güvenlik ve Kontrol Sistemleri",
+        "description_tr": "Sürüş güvenliği, frenleme, yönlendirme ve anlık kontrol kabiliyetini doğrudan etkileyen kritik bileşenleri kapsar. Bu alan yüksek riskli güvenlik parçalarını içerir.",
+        "seo_focus": [
+          "fren performansı",
+          "sürüş güvenliği",
+          "kontrol mekanizması",
+          "denge sistemi"
+        ],
+        "subsystems": [
+          {
+            "subsystem_id": "brake_system",
+            "subsystem_tr": "Fren Sistemi",
+            "technical_scope": "Yavaşlatma ve durdurma kuvvetinin oluşturulmasını sağlayan hidrolik ve mekanik bileşenler.",
+            "part_types": [
+              {
+                "part_type_id": "brake_disc",
+                "part_type_tr": "Fren Diski",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "disk fren",
+                  "fren yüzeyi",
+                  "ısı dağılımı",
+                  "frenleme kararlılığı",
+                  "durma mesafesi"
+                ]
+              },
+              {
+                "part_type_id": "brake_pad",
+                "part_type_tr": "Fren Balatası",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "balata tutuşu",
+                  "sürtünme katsayısı",
+                  "fren tepkisi",
+                  "aşınma kontrolü",
+                  "güvenli duruş"
+                ]
+              },
+              {
+                "part_type_id": "brake_caliper",
+                "part_type_tr": "Fren Kaliperi",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "hidrolik sıkıştırma",
+                  "balata baskısı",
+                  "fren mekanizması",
+                  "kaliper gövdesi",
+                  "fren dengesi"
+                ]
+              },
+              {
+                "part_type_id": "brake_master_cylinder",
+                "part_type_tr": "Fren Ana Merkezi",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "hidrolik basınç",
+                  "fren kolu tepkisi",
+                  "sıvı aktarımı",
+                  "kontrol hassasiyeti",
+                  "fren sistemi güvenliği"
+                ]
+              },
+              {
+                "part_type_id": "brake_hose",
+                "part_type_tr": "Fren Hortumu",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "hidrolik hat",
+                  "basınç iletimi",
+                  "fren hattı",
+                  "sıvı transferi",
+                  "sistem bütünlüğü"
+                ]
+              }
+            ]
+          },
+          {
+            "subsystem_id": "steering_system",
+            "subsystem_tr": "Direksiyon Sistemi",
+            "technical_scope": "Yönlendirme hareketinin ön tekerleğe iletilmesini sağlayan mekanik bağlantılar.",
+            "part_types": [
+              {
+                "part_type_id": "handlebar",
+                "part_type_tr": "Gidon",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "yön kontrolü",
+                  "sürüş hakimiyeti",
+                  "manevra kabiliyeti",
+                  "ön teker yönlendirme",
+                  "kontrol ergonomisi"
+                ]
+              },
+              {
+                "part_type_id": "triple_clamp",
+                "part_type_tr": "Üst Tabla",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "ön maşa bağlantısı",
+                  "direksiyon rijitliği",
+                  "şasi bağlantısı",
+                  "ön denge",
+                  "yapısal sabitleme"
+                ]
+              },
+              {
+                "part_type_id": "steering_bearing",
+                "part_type_tr": "Direksiyon Rulmanı",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "dönüş hassasiyeti",
+                  "titreşim azaltma",
+                  "akıcı yönlendirme",
+                  "ön kafa bağlantısı",
+                  "sürüş stabilitesi"
+                ]
+              },
+              {
+                "part_type_id": "steering_damper",
+                "part_type_tr": "Gidon Amortisörü",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "salınım kontrolü",
+                  "yüksek hız dengesi",
+                  "titreşim sönümleme",
+                  "stabilite artırma",
+                  "ön kontrol sistemi"
+                ]
+              },
+              {
+                "part_type_id": "clip_on",
+                "part_type_tr": "Klipon Gidon",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "sportif sürüş pozisyonu",
+                  "ön kontrol hassasiyeti",
+                  "direksiyon açısı",
+                  "agresif sürüş",
+                  "kontrol optimizasyonu"
+                ]
+              }
+            ]
+          },
+          {
+            "subsystem_id": "control_levers",
+            "subsystem_tr": "Kontrol Kolları",
+            "technical_scope": "Sürücünün fren ve debriyaj sistemine fiziksel komut vermesini sağlayan el kumandaları.",
+            "part_types": [
+              {
+                "part_type_id": "brake_lever",
+                "part_type_tr": "Fren Kolu",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "anlık fren tepkisi",
+                  "kontrol hassasiyeti",
+                  "el kumandası",
+                  "fren komutu",
+                  "güvenli duruş"
+                ]
+              },
+              {
+                "part_type_id": "clutch_lever",
+                "part_type_tr": "Debriyaj Kolu",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "vites geçiş kontrolü",
+                  "kavrama komutu",
+                  "motor aktarımı",
+                  "sürüş kontrolü",
+                  "mekanik bağlantı"
+                ]
+              },
+              {
+                "part_type_id": "throttle_cable",
+                "part_type_tr": "Gaz Teli",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "gaz kontrolü",
+                  "motor tepki süresi",
+                  "hızlanma komutu",
+                  "mekanik iletim",
+                  "sürüş dinamizmi"
+                ]
+              },
+              {
+                "part_type_id": "clutch_cable",
+                "part_type_tr": "Debriyaj Teli",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "kavrama iletimi",
+                  "mekanik bağlantı",
+                  "vites uyumu",
+                  "sürüş hassasiyeti",
+                  "kontrol kablosu"
+                ]
+              },
+              {
+                "part_type_id": "brake_light_switch",
+                "part_type_tr": "Fren Müşürü",
+                "risk_level": "medium",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "fren sinyali",
+                  "arka stop tetikleme",
+                  "elektrik bağlantısı",
+                  "güvenlik uyarısı",
+                  "kontrol devresi"
+                ]
+              }
+            ]
+          }
+        ],
+        "semantic_enforcement": {
+          "domain_mandatory_semantic_terms_min": 6,
+          "intent_policy": {
+            "search_intent_type": "mixed",
+            "transactional_requires": [
+              "uyum",
+              "montaj",
+              "kullanım"
+            ],
+            "informational_requires": [
+              "işlev",
+              "rol",
+              "sistem"
+            ],
+            "mixed_requires": [
+              "işlev",
+              "kullanım",
+              "sistem"
+            ]
+          },
+          "anti_generic_term_list_policy": {
+            "reject_if_contains_any": true,
+            "allow_if_contextual": false
+          }
+        }
+      },
+      {
+        "domain_id": "safety_control_systems",
+        "domain_tr": "Güvenlik ve Kontrol Sistemleri",
+        "description_tr": "Sürüş güvenliği, frenleme, yönlendirme ve denge kontrolünü doğrudan etkileyen kritik bileşenleri kapsar. Bu domain yüksek riskli güvenlik sistemlerini içerir.",
+        "seo_focus": [
+          "fren performansı",
+          "sürüş güvenliği",
+          "denge kontrolü",
+          "yön hakimiyeti"
+        ],
+        "subsystems": [
+          {
+            "subsystem_id": "brake_system",
+            "subsystem_tr": "Fren Sistemi",
+            "technical_scope": "Yavaşlatma ve durdurma kuvvetini oluşturan hidrolik ve mekanik fren bileşenleri.",
+            "part_types": [
+              {
+                "part_type_id": "brake_disc",
+                "part_type_tr": "Fren Diski",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "disk fren",
+                  "fren yüzeyi",
+                  "ısı yönetimi",
+                  "durma mesafesi",
+                  "fren stabilitesi"
+                ]
+              },
+              {
+                "part_type_id": "brake_pad",
+                "part_type_tr": "Fren Balatası",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "balata sürtünmesi",
+                  "fren tepkisi",
+                  "aşınma kontrolü",
+                  "güvenli duruş",
+                  "fren performansı"
+                ]
+              },
+              {
+                "part_type_id": "brake_caliper",
+                "part_type_tr": "Fren Kaliperi",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "hidrolik baskı",
+                  "balata sıkıştırma",
+                  "fren mekanizması",
+                  "kaliper gövdesi",
+                  "kontrollü yavaşlama"
+                ]
+              },
+              {
+                "part_type_id": "brake_master_cylinder",
+                "part_type_tr": "Fren Ana Merkezi",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "hidrolik basınç",
+                  "fren kolu iletimi",
+                  "sıvı aktarımı",
+                  "kontrol hassasiyeti",
+                  "fren güvenliği"
+                ]
+              },
+              {
+                "part_type_id": "abs_sensor",
+                "part_type_tr": "ABS Sensörü",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "kilitlenme önleme",
+                  "teker hız algılama",
+                  "elektronik fren kontrolü",
+                  "denge optimizasyonu",
+                  "acil fren desteği"
+                ]
+              }
+            ]
+          },
+          {
+            "subsystem_id": "steering_system",
+            "subsystem_tr": "Direksiyon Sistemi",
+            "technical_scope": "Ön teker yönlendirmesini sağlayan mekanik bağlantı ve sabitleme bileşenleri.",
+            "part_types": [
+              {
+                "part_type_id": "handlebar",
+                "part_type_tr": "Gidon",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "yön kontrolü",
+                  "sürüş hakimiyeti",
+                  "manevra kabiliyeti",
+                  "ön teker yönlendirme",
+                  "kontrol ergonomisi"
+                ]
+              },
+              {
+                "part_type_id": "steering_bearing",
+                "part_type_tr": "Direksiyon Rulmanı",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "akıcı dönüş",
+                  "titreşim azaltma",
+                  "ön kafa bağlantısı",
+                  "sürüş stabilitesi",
+                  "dönüş hassasiyeti"
+                ]
+              },
+              {
+                "part_type_id": "triple_clamp",
+                "part_type_tr": "Üst Tabla",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "maşa bağlantısı",
+                  "ön denge",
+                  "şasi sabitleme",
+                  "direksiyon rijitliği",
+                  "yapısal bütünlük"
+                ]
+              },
+              {
+                "part_type_id": "steering_stem",
+                "part_type_tr": "Direksiyon Mili",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "ön kafa mili",
+                  "dönüş aktarımı",
+                  "şasi entegrasyonu",
+                  "mekanik iletim",
+                  "yön kontrolü"
+                ]
+              },
+              {
+                "part_type_id": "steering_damper",
+                "part_type_tr": "Gidon Amortisörü",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "salınım kontrolü",
+                  "yüksek hız dengesi",
+                  "titreşim sönümleme",
+                  "stabilite artırma",
+                  "ön kontrol sistemi"
+                ]
+              }
+            ]
+          },
+          {
+            "subsystem_id": "traction_control",
+            "subsystem_tr": "Çekiş ve Denge Kontrolü",
+            "technical_scope": "Tekerlek kaymasını ve dengesiz hızlanmayı elektronik olarak kontrol eden sistem bileşenleri.",
+            "part_types": [
+              {
+                "part_type_id": "traction_control_unit",
+                "part_type_tr": "Çekiş Kontrol Ünitesi",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "kayma kontrolü",
+                  "elektronik denge",
+                  "hız sensörü verisi",
+                  "motor tork yönetimi",
+                  "sürüş güvenliği"
+                ]
+              },
+              {
+                "part_type_id": "wheel_speed_sensor",
+                "part_type_tr": "Teker Hız Sensörü",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "dönüş algılama",
+                  "sensör verisi",
+                  "elektronik denetim",
+                  "teker takibi",
+                  "denge sistemi"
+                ]
+              },
+              {
+                "part_type_id": "lean_angle_sensor",
+                "part_type_tr": "Yatış Sensörü",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "viraj açısı",
+                  "denge analizi",
+                  "eğim algılama",
+                  "elektronik stabilite",
+                  "sürüş optimizasyonu"
+                ]
+              },
+              {
+                "part_type_id": "ecu_unit",
+                "part_type_tr": "Motor Kontrol Ünitesi",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "elektronik kontrol",
+                  "motor yönetimi",
+                  "sensör entegrasyonu",
+                  "yakıt ayarı",
+                  "ateşleme kontrolü"
+                ]
+              },
+              {
+                "part_type_id": "rollover_sensor",
+                "part_type_tr": "Devrilme Sensörü",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "acil kapatma",
+                  "denge algılama",
+                  "güvenlik kesici",
+                  "elektronik tetikleme",
+                  "sürüş koruma"
+                ]
+              }
+            ]
+          },
+          {
+            "subsystem_id": "stability_control",
+            "subsystem_tr": "Stabilite Kontrolü",
+            "technical_scope": "Sürüş sırasında denge ve stabiliteyi artırmak için elektronik olarak müdahale eden sistem bileşenleri.",
+            "part_types": [
+              {
+                "part_type_id": "stability_control_unit",
+                "part_type_tr": "Stabilite Kontrol Ünitesi",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "denge kontrolü",
+                  "elektronik stabilite",
+                  "hız sensörü verisi",
+                  "motor tork yönetimi",
+                  "sürüş güvenliği"
+                ]
+              }
+            ]
+          }
+        ],
+        "semantic_enforcement": {
+          "domain_mandatory_semantic_terms_min": 6,
+          "intent_policy": {
+            "search_intent_type": "mixed",
+            "transactional_requires": [
+              "uyum",
+              "montaj",
+              "kullanım"
+            ],
+            "informational_requires": [
+              "işlev",
+              "rol",
+              "sistem"
+            ],
+            "mixed_requires": [
+              "işlev",
+              "kullanım",
+              "sistem"
+            ]
+          },
+          "anti_generic_term_list_policy": {
+            "reject_if_contains_any": true,
+            "allow_if_contextual": false
+          }
+        }
+      },
+      {
+        "domain_id": "engine_transmission_systems",
+        "domain_tr": "Motor ve Güç Aktarım Sistemleri",
+        "description_tr": "Yanma, tork üretimi ve bu gücün arka tekerleğe aktarımını sağlayan mekanik ve hareketli sistem bileşenlerini kapsar.",
+        "seo_focus": [
+          "motor performansı",
+          "güç aktarımı",
+          "tork üretimi",
+          "vites mekanizması"
+        ],
+        "subsystems": [
+          {
+            "subsystem_id": "internal_engine",
+            "subsystem_tr": "Motor İç Aksamı",
+            "technical_scope": "Yanma odası ve hareketli ana motor bileşenleri.",
+            "part_types": [
+              {
+                "part_type_id": "piston",
+                "part_type_tr": "Piston",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "yanma basıncı",
+                  "silindir hareketi",
+                  "güç üretimi",
+                  "motor verimi",
+                  "mekanik dönüşüm"
+                ]
+              },
+              {
+                "part_type_id": "crankshaft",
+                "part_type_tr": "Krank Mili",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "dönüş hareketi",
+                  "tork aktarımı",
+                  "motor dengesi",
+                  "mekanik senkronizasyon",
+                  "güç iletimi"
+                ]
+              },
+              {
+                "part_type_id": "camshaft",
+                "part_type_tr": "Eksantrik Mili",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "supap zamanlaması",
+                  "valf kontrolü",
+                  "hava akışı",
+                  "motor senkronizasyonu",
+                  "performans optimizasyonu"
+                ]
+              },
+              {
+                "part_type_id": "cylinder",
+                "part_type_tr": "Silindir",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "yanma odası",
+                  "basınç üretimi",
+                  "motor hacmi",
+                  "ısı transferi",
+                  "mekanik dayanım"
+                ]
+              },
+              {
+                "part_type_id": "connecting_rod",
+                "part_type_tr": "Biyel Kolu",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "hareket aktarımı",
+                  "krank bağlantısı",
+                  "mekanik kuvvet",
+                  "yanma dönüşümü",
+                  "motor senkronu"
+                ]
+              }
+            ]
+          },
+          {
+            "subsystem_id": "transmission_system",
+            "subsystem_tr": "Şanzıman Sistemi",
+            "technical_scope": "Motor gücünün oranlanarak arka tekerleğe iletilmesini sağlayan dişli mekanizmaları.",
+            "part_types": [
+              {
+                "part_type_id": "gear_set",
+                "part_type_tr": "Dişli Seti",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "vites oranı",
+                  "güç iletimi",
+                  "tork dağılımı",
+                  "mekanik aktarım",
+                  "şanzıman performansı"
+                ]
+              },
+              {
+                "part_type_id": "clutch_plate",
+                "part_type_tr": "Debriyaj Balatası",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "kavrama yüzeyi",
+                  "güç bağlantısı",
+                  "vites geçişi",
+                  "motor ayrımı",
+                  "tork kontrolü"
+                ]
+              },
+              {
+                "part_type_id": "clutch_basket",
+                "part_type_tr": "Debriyaj Sepeti",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "kavrama grubu",
+                  "dönüş iletimi",
+                  "mekanik bağlantı",
+                  "şanzıman uyumu",
+                  "motor aktarımı"
+                ]
+              },
+              {
+                "part_type_id": "shift_drum",
+                "part_type_tr": "Vites Tamburu",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "vites geçiş mekanizması",
+                  "dişli konumu",
+                  "mekanik senkron",
+                  "şanzıman kontrolü",
+                  "geçiş hassasiyeti"
+                ]
+              },
+              {
+                "part_type_id": "shift_fork",
+                "part_type_tr": "Vites Çatalı",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "dişli yönlendirme",
+                  "vites hizalama",
+                  "mekanik geçiş",
+                  "şanzıman içi hareket",
+                  "senkronizasyon"
+                ]
+              }
+            ]
+          },
+          {
+            "subsystem_id": "final_drive_system",
+            "subsystem_tr": "Son Aktarma Sistemi",
+            "technical_scope": "Şanzımandan çıkan gücün arka tekerleğe iletilmesini sağlayan zincir veya dişli mekanizması.",
+            "part_types": [
+              {
+                "part_type_id": "chain",
+                "part_type_tr": "Zincir",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "güç aktarımı",
+                  "tork iletimi",
+                  "arka teker dönüşü",
+                  "aktarma sistemi",
+                  "mekanik bağlantı"
+                ]
+              },
+              {
+                "part_type_id": "front_sprocket",
+                "part_type_tr": "Ön Dişli",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "motor çıkışı",
+                  "zincir uyumu",
+                  "aktarma oranı",
+                  "tork dağılımı",
+                  "şanzıman bağlantısı"
+                ]
+              },
+              {
+                "part_type_id": "rear_sprocket",
+                "part_type_tr": "Arka Dişli",
+                "risk_level": "high",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "arka teker dönüşü",
+                  "zincir teması",
+                  "tork iletimi",
+                  "aktarma verimi",
+                  "sürüş gücü"
+                ]
+              },
+              {
+                "part_type_id": "chain_tensioner",
+                "part_type_tr": "Zincir Gergisi",
+                "risk_level": "medium",
+                "content_depth": "normal",
+                "seo_semantic_cluster": [
+                  "zincir hizalama",
+                  "gerginlik ayarı",
+                  "aktarma stabilitesi",
+                  "titreşim kontrolü",
+                  "mekanik denge"
+                ]
+              },
+              {
+                "part_type_id": "drive_shaft",
+                "part_type_tr": "Kardan Mili",
+                "risk_level": "high",
+                "content_depth": "extended",
+                "seo_semantic_cluster": [
+                  "şaft tahrik",
+                  "mekanik iletim",
+                  "arka diferansiyel",
+                  "dönüş aktarımı",
+                  "güç dağılımı"
+                ]
+              }
+            ]
+          }
+        ],
+        "semantic_enforcement": {
+          "domain_mandatory_semantic_terms_min": 4,
+          "intent_policy": {
+            "search_intent_type": "mixed",
+            "transactional_requires": [
+              "uyum",
+              "montaj",
+              "kullanım"
+            ],
+            "informational_requires": [
+              "işlev",
+              "rol",
+              "sistem"
+            ],
+            "mixed_requires": [
+              "işlev",
+              "kullanım",
+              "sistem"
+            ]
+          },
+          "anti_generic_term_list_policy": {
+            "reject_if_contains_any": true,
+            "allow_if_contextual": false
+          }
+        }
+      },
+      {
+        "domain_id": "suspension_chassis_systems",
+        "domain_tr": "Süspansiyon ve Şasi Sistemleri",
+        "description_tr": "Yol tutuşu, darbe emilimi ve yapısal rijitliği sağlayan süspansiyon ve taşıyıcı gövde bileşenlerini kapsar.",
+        "seo_focus": [
+          "yol tutuş",
+          "şasi dengesi",
+          "darbe emilimi",
+          "viraj stabilitesi"
+        ],
+        "subsystems": [
+          {
+            "subsystem_id": "front_suspension",
+            "subsystem_tr": "Ön Süspansiyon",
+            "technical_scope": "Ön tekerlekte darbe sönümleme ve yön stabilitesi sağlayan mekanik bileşenler.",
+            "part_types": [
+              {
+                "part_type_id": "front_fork",
+                "subsystem_tr": "Ön Süspansiyon",
+                "technical_scope": "Ön tekerlekte darbe sönümleme ve yön stabilitesi sağlayan mekanik bileşenler.",
+                "part_types": [
+                  {
+                    "part_type_id": "front_fork",
+                    "part_type_tr": "Ön Amortisör",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "darbe sönümleme",
+                      "ön denge",
+                      "viraj kontrolü",
+                      "yol teması",
+                      "sürüş stabilitesi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fork_seal",
+                    "part_type_tr": "Amortisör Keçesi",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yağ sızdırmazlık",
+                      "süspansiyon koruma",
+                      "hidrolik bütünlük",
+                      "darbe kontrolü",
+                      "sistem dayanımı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fork_spring",
+                    "part_type_tr": "Maşa Yayı",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yük taşıma",
+                      "ön esneme",
+                      "denge dağılımı",
+                      "sürüş konforu",
+                      "mekanik destek"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fork_triple_lower",
+                    "part_type_tr": "Alt Tabla",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "maşa sabitleme",
+                      "şasi bağlantısı",
+                      "ön rijitlik",
+                      "yapısal denge",
+                      "kontrol bütünlüğü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fork_bushing",
+                    "part_type_tr": "Maşa Burcu",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "titreşim azaltma",
+                      "maşa iç hareket",
+                      "sürtünme kontrolü",
+                      "ön süspansiyon uyumu",
+                      "denge optimizasyonu"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "rear_suspension",
+                "subsystem_tr": "Arka Süspansiyon",
+                "technical_scope": "Arka teker yük dengesini ve yol temasını yöneten amortisör ve bağlantı bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "rear_shock",
+                    "part_type_tr": "Arka Amortisör",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "arka darbe emilimi",
+                      "yük dengesi",
+                      "viraj stabilitesi",
+                      "sürüş konforu",
+                      "şasi kontrolü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "swingarm",
+                    "part_type_tr": "Salıncak",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "arka teker bağlantısı",
+                      "şasi entegrasyonu",
+                      "denge aktarımı",
+                      "yapısal dayanım",
+                      "sürüş stabilitesi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "linkage",
+                    "part_type_tr": "Bağlantı Kolu",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "süspansiyon oranı",
+                      "hareket iletimi",
+                      "arka esneme",
+                      "denge ayarı",
+                      "mekanik bağlantı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "shock_mount",
+                    "part_type_tr": "Amortisör Bağlantı Ayağı",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "arka sabitleme",
+                      "yük aktarımı",
+                      "şasi bağlantısı",
+                      "darbe iletimi",
+                      "rijit yapı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "swingarm_bearing",
+                    "part_type_tr": "Salıncak Rulmanı",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "dönüş hareketi",
+                      "arka pivot",
+                      "titreşim azaltma",
+                      "denge stabilitesi",
+                      "mekanik akıcılık"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "frame_system",
+                "subsystem_tr": "Şasi Sistemi",
+                "technical_scope": "Motor ve tüm bileşenleri taşıyan ana yapısal gövde elemanları.",
+                "part_types": [
+                  {
+                    "part_type_id": "main_frame",
+                    "part_type_tr": "Ana Şasi",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "taşıyıcı yapı",
+                      "motor montajı",
+                      "rijitlik",
+                      "denge merkezi",
+                      "yapısal bütünlük"
+                    ]
+                  },
+                  {
+                    "part_type_id": "subframe",
+                    "part_type_tr": "Arka Şasi",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "arka taşıyıcı",
+                      "sele bağlantısı",
+                      "yük desteği",
+                      "şasi uzantısı",
+                      "denge dağılımı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "engine_mount",
+                    "part_type_tr": "Motor Bağlantı Takozu",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "motor sabitleme",
+                      "titreşim azaltma",
+                      "şasi entegrasyonu",
+                      "yük transferi",
+                      "mekanik stabilite"
+                    ]
+                  },
+                  {
+                    "part_type_id": "crash_bar",
+                    "part_type_tr": "Koruma Demiri",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yan koruma",
+                      "darbe azaltma",
+                      "gövde savunma",
+                      "motor koruma",
+                      "yapısal destek"
+                    ]
+                  },
+                  {
+                    "part_type_id": "center_stand",
+                    "part_type_tr": "Orta Sehpa",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "park stabilitesi",
+                      "bakım kolaylığı",
+                      "denge desteği",
+                      "sabitleme mekanizması",
+                      "servis konumu"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "domain_id": "electrical_lighting_systems",
+            "domain_tr": "Elektrik ve Aydınlatma Sistemleri",
+            "description_tr": "Ateşleme, enerji üretimi, dağıtımı ve sürüş sırasında görünürlük sağlayan aydınlatma bileşenlerini kapsar.",
+            "seo_focus": [
+              "ateşleme sistemi",
+              "aydınlatma performansı",
+              "elektrik dağıtımı",
+              "görüş güvenliği"
+            ],
+            "subsystems": [
+              {
+                "subsystem_id": "ignition_system",
+                "subsystem_tr": "Ateşleme Sistemi",
+                "technical_scope": "Yanma sürecini başlatan elektriksel ateşleme bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "spark_plug",
+                    "part_type_tr": "Buji",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "ateşleme kıvılcımı",
+                      "yanma başlatma",
+                      "motor çalıştırma",
+                      "yakıt ateşleme",
+                      "performans verimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "ignition_coil",
+                    "part_type_tr": "Ateşleme Bobini",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yüksek voltaj üretimi",
+                      "buji tetikleme",
+                      "ateşleme kontrolü",
+                      "elektrik dönüşümü",
+                      "motor verimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "cdi_unit",
+                    "part_type_tr": "CDI Ünitesi",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "ateşleme zamanlaması",
+                      "elektronik kontrol",
+                      "motor senkronu",
+                      "devir yönetimi",
+                      "performans optimizasyonu"
+                    ]
+                  },
+                  {
+                    "part_type_id": "stator",
+                    "part_type_tr": "Stator",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "elektrik üretimi",
+                      "manyetik alan",
+                      "şarj sistemi",
+                      "enerji dönüşümü",
+                      "motor jeneratör"
+                    ]
+                  },
+                  {
+                    "part_type_id": "rectifier_regulator",
+                    "part_type_tr": "Regülatör",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "voltaj düzenleme",
+                      "akım kontrolü",
+                      "şarj dengesi",
+                      "elektrik koruma",
+                      "batarya stabilitesi"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "lighting_system",
+                "subsystem_tr": "Aydınlatma Sistemi",
+                "technical_scope": "Gece sürüşü ve görünürlük için gerekli ışık bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "headlight",
+                    "part_type_tr": "Ön Far",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "gece görüşü",
+                      "yol aydınlatma",
+                      "uzun kısa far",
+                      "sürüş güvenliği",
+                      "ışık performansı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "taillight",
+                    "part_type_tr": "Arka Stop",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "arka görünürlük",
+                      "fren sinyali",
+                      "güvenlik uyarısı",
+                      "ışık entegrasyonu",
+                      "trafik farkındalığı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "turn_signal",
+                    "part_type_tr": "Sinyal Lambası",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yön bildirimi",
+                      "trafik güvenliği",
+                      "görsel uyarı",
+                      "yan sinyal",
+                      "sürüş iletişimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "license_plate_light",
+                    "part_type_tr": "Plaka Lambası",
+                    "risk_level": "medium",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "plaka görünürlüğü",
+                      "yasal aydınlatma",
+                      "arka ışık",
+                      "gece görünüm",
+                      "trafik uyumu"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fog_light",
+                    "part_type_tr": "Sis Farı",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "düşük görüş desteği",
+                      "sisli hava",
+                      "ön aydınlatma",
+                      "yol güvenliği",
+                      "görüş artırma"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "electrical_power_distribution",
+                "subsystem_tr": "Elektrik Dağıtım Sistemi",
+                "technical_scope": "Enerjinin depolanması ve bileşenlere dağıtılması.",
+                "part_types": [
+                  {
+                    "part_type_id": "battery",
+                    "part_type_tr": "Akü",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "enerji depolama",
+                      "marş gücü",
+                      "elektrik besleme",
+                      "voltaj stabilitesi",
+                      "başlatma sistemi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "starter_motor",
+                    "part_type_tr": "Marş Motoru",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "motor çalıştırma",
+                      "dönüş başlatma",
+                      "ilk hareket",
+                      "elektrik tahrik",
+                      "başlangıç sistemi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "wiring_harness",
+                    "part_type_tr": "Kablo Tesisatı",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "elektrik iletimi",
+                      "bağlantı ağı",
+                      "sensör entegrasyonu",
+                      "devre yönetimi",
+                      "enerji dağılımı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fuse_box",
+                    "part_type_tr": "Sigorta Kutusu",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "devre koruma",
+                      "aşırı akım",
+                      "elektrik güvenliği",
+                      "sigorta yönetimi",
+                      "enerji kontrolü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "relay",
+                    "part_type_tr": "Röle",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "elektrik anahtarlama",
+                      "devre kontrolü",
+                      "yük yönetimi",
+                      "akım tetikleme",
+                      "sistem koruma"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "semantic_enforcement": {
+          "domain_mandatory_semantic_terms_min": 4,
+          "intent_policy": {
+            "search_intent_type": "mixed",
+            "transactional_requires": [
+              "uyum",
+              "montaj",
+              "kullanım"
+            ],
+            "informational_requires": [
+              "işlev",
+              "rol",
+              "sistem"
+            ],
+            "mixed_requires": [
+              "işlev",
+              "kullanım",
+              "sistem"
+            ]
+          },
+          "anti_generic_term_list_policy": {
+            "reject_if_contains_any": true,
+            "allow_if_contextual": false
+          }
+        }
+      },
+      {
+        "meta": {
+          "ontology_version": "1.3",
+          "language": "tr",
+          "use_case": "seo_content_engine",
+          "structure_type": "hierarchical_domain_subsystem_part",
+          "scalability": "enterprise_scale"
+        },
+        "domains": [
+          {
+            "domain_id": "body_fairing_systems",
+            "domain_tr": "Gövde ve Kaporta Sistemleri",
+            "description_tr": "Motosikletin dış yüzeyini oluşturan, aerodinamik yapı, sürücü koruması ve estetik bütünlüğü sağlayan kaporta bileşenlerini kapsar.",
+            "seo_focus": [
+              "kaporta parçası",
+              "aerodinamik yapı",
+              "gövde koruma",
+              "estetik bütünlük"
+            ],
+            "subsystems": [
+              {
+                "subsystem_id": "front_fairing_group",
+                "subsystem_tr": "Ön Kaporta Grubu",
+                "technical_scope": "Ön bölümde rüzgar yönlendirme ve far entegrasyonu sağlayan dış gövde parçaları.",
+                "part_types": [
+                  {
+                    "part_type_id": "front_fairing",
+                    "part_type_tr": "Ön Grenaj",
+                    "risk_level": "medium",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "ön kaplama",
+                      "rüzgar yönlendirme",
+                      "far entegrasyonu",
+                      "aerodinamik yüzey",
+                      "gövde bütünlüğü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "windshield",
+                    "part_type_tr": "Ön Cam",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "rüzgar koruması",
+                      "hava akışı",
+                      "sürüş konforu",
+                      "ön görüş",
+                      "aerodinamik destek"
+                    ]
+                  },
+                  {
+                    "part_type_id": "headlight_cover",
+                    "part_type_tr": "Far Muhafazası",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "far koruma",
+                      "ön aydınlatma çerçevesi",
+                      "gövde entegrasyonu",
+                      "estetik uyum",
+                      "ön panel"
+                    ]
+                  },
+                  {
+                    "part_type_id": "front_fender",
+                    "part_type_tr": "Ön Çamurluk",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "teker koruma",
+                      "çamur engelleme",
+                      "yol sıçrama kontrolü",
+                      "ön teker kaplama",
+                      "gövde koruma"
+                    ]
+                  },
+                  {
+                    "part_type_id": "air_duct_panel",
+                    "part_type_tr": "Hava Kanalı Paneli",
+                    "risk_level": "low",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "hava yönlendirme",
+                      "motor soğutma desteği",
+                      "aerodinamik geçiş",
+                      "ön panel hava akışı",
+                      "gövde tasarımı"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "side_body_panels",
+                "subsystem_tr": "Yan Gövde Panelleri",
+                "technical_scope": "Motor yan yüzeylerini kaplayan ve yapısal bütünlüğü tamamlayan kaplama elemanları.",
+                "part_types": [
+                  {
+                    "part_type_id": "side_fairing_left",
+                    "part_type_tr": "Sol Yan Grenaj",
+                    "risk_level": "medium",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yan kaplama",
+                      "motor koruma",
+                      "estetik panel",
+                      "gövde bütünlüğü",
+                      "aerodinamik yüzey"
+                    ]
+                  },
+                  {
+                    "part_type_id": "side_fairing_right",
+                    "part_type_tr": "Sağ Yan Grenaj",
+                    "risk_level": "medium",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yan gövde paneli",
+                      "motor çevresi kaplama",
+                      "estetik tasarım",
+                      "koruyucu yüzey",
+                      "kaporta uyumu"
+                    ]
+                  },
+                  {
+                    "part_type_id": "belly_pan",
+                    "part_type_tr": "Alt Grenaj",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "alt motor koruma",
+                      "hava yönlendirme",
+                      "şasi alt kaplama",
+                      "gövde aerodinamiği",
+                      "alt panel"
+                    ]
+                  },
+                  {
+                    "part_type_id": "tank_cover",
+                    "part_type_tr": "Depo Kaplama",
+                    "risk_level": "low",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yakıt deposu kaplama",
+                      "estetik yüzey",
+                      "gövde entegrasyonu",
+                      "tasarım bütünlüğü",
+                      "üst panel"
+                    ]
+                  },
+                  {
+                    "part_type_id": "radiator_shroud",
+                    "part_type_tr": "Radyatör Kapağı",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "soğutma paneli",
+                      "hava akışı yönlendirme",
+                      "yan kaplama",
+                      "motor koruma",
+                      "gövde tasarımı"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "rear_body_group",
+                "subsystem_tr": "Arka Gövde Grubu",
+                "technical_scope": "Sele altı ve arka bölümde yer alan kaplama ve taşıyıcı gövde parçaları.",
+                "part_types": [
+                  {
+                    "part_type_id": "rear_fairing",
+                    "part_type_tr": "Arka Grenaj",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "arka kaplama",
+                      "sele altı panel",
+                      "gövde estetiği",
+                      "arka tasarım",
+                      "yapısal bütünlük"
+                    ]
+                  },
+                  {
+                    "part_type_id": "rear_fender",
+                    "part_type_tr": "Arka Çamurluk",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "arka teker koruma",
+                      "su sıçrama önleme",
+                      "yol teması",
+                      "gövde kaplama",
+                      "arka stabilite"
+                    ]
+                  },
+                  {
+                    "part_type_id": "tail_cover",
+                    "part_type_tr": "Kuyruk Kapağı",
+                    "risk_level": "low",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "arka üst panel",
+                      "tasarım bütünlüğü",
+                      "sele arka kaplama",
+                      "estetik uyum",
+                      "arka gövde"
+                    ]
+                  },
+                  {
+                    "part_type_id": "license_plate_holder",
+                    "part_type_tr": "Plakalık",
+                    "risk_level": "low",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "plaka sabitleme",
+                      "arka montaj",
+                      "yasal konumlandırma",
+                      "gövde bağlantısı",
+                      "arka aksesuar"
+                    ]
+                  },
+                  {
+                    "part_type_id": "seat_cowl",
+                    "part_type_tr": "Artçı Sele Kapağı",
+                    "risk_level": "low",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "arka sele kaplama",
+                      "tek kişilik görünüm",
+                      "estetik tasarım",
+                      "arka gövde paneli",
+                      "sportif stil"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "domain_id": "cooling_filtration_systems",
+            "domain_tr": "Soğutma ve Filtrasyon Sistemleri",
+            "description_tr": "Motor sıcaklığını düzenleyen ve çalışma ortamını temiz tutan sıvı, hava ve yağ filtreleme bileşenlerini kapsar.",
+            "seo_focus": [
+              "motor soğutma",
+              "filtreleme sistemi",
+              "sıcaklık kontrolü",
+              "motor koruma"
+            ],
+            "subsystems": [
+              {
+                "subsystem_id": "cooling_system",
+                "subsystem_tr": "Soğutma Sistemi",
+                "technical_scope": "Motor ısısını kontrol eden sıvı dolaşım ve hava akış bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "radiator",
+                    "part_type_tr": "Radyatör",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "ısı dağılımı",
+                      "sıvı dolaşımı",
+                      "motor sıcaklık kontrolü",
+                      "soğutma verimi",
+                      "termal denge"
+                    ]
+                  },
+                  {
+                    "part_type_id": "cooling_fan",
+                    "part_type_tr": "Radyatör Fanı",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "hava akışı",
+                      "ısı tahliye",
+                      "fan devresi",
+                      "motor koruma",
+                      "soğutma desteği"
+                    ]
+                  },
+                  {
+                    "part_type_id": "thermostat",
+                    "part_type_tr": "Termostat",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "sıcaklık regülasyonu",
+                      "soğutma açma kapama",
+                      "motor ısı dengesi",
+                      "termal kontrol",
+                      "sistem yönetimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "water_pump",
+                    "part_type_tr": "Su Pompası",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "soğutma sıvısı dolaşımı",
+                      "motor koruma",
+                      "ısı transferi",
+                      "pompa mekanizması",
+                      "termal verim"
+                    ]
+                  },
+                  {
+                    "part_type_id": "coolant_hose",
+                    "part_type_tr": "Radyatör Hortumu",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "sıvı iletimi",
+                      "soğutma hattı",
+                      "bağlantı borusu",
+                      "ısı transferi",
+                      "sistem bütünlüğü"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "oil_filtration_system",
+                "subsystem_tr": "Yağ Filtrasyon Sistemi",
+                "technical_scope": "Motor yağının temizliğini ve dolaşımını sağlayan filtre ve sızdırmazlık bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "oil_filter",
+                    "part_type_tr": "Yağ Filtresi",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yağ temizleme",
+                      "motor koruma",
+                      "partikül filtreleme",
+                      "yağ dolaşımı",
+                      "iç aşınma kontrolü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "oil_pump",
+                    "part_type_tr": "Yağ Pompası",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yağ basıncı",
+                      "dolaşım sistemi",
+                      "motor iç yağlama",
+                      "mekanik koruma",
+                      "performans dengesi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "oil_cooler",
+                    "part_type_tr": "Yağ Soğutucu",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yağ sıcaklık kontrolü",
+                      "termal denge",
+                      "motor performansı",
+                      "ısı tahliye",
+                      "yağ verimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "oil_strainer",
+                    "part_type_tr": "Yağ Süzgeci",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "ön filtreleme",
+                      "partikül tutma",
+                      "motor koruma",
+                      "yağ akışı",
+                      "iç temizlik"
+                    ]
+                  },
+                  {
+                    "part_type_id": "oil_seal",
+                    "part_type_tr": "Yağ Keçesi",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "sızdırmazlık",
+                      "motor iç basınç",
+                      "yağ kaçak önleme",
+                      "mil koruma",
+                      "mekanik izolasyon"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "air_filtration_system",
+                "subsystem_tr": "Hava Filtrasyon Sistemi",
+                "technical_scope": "Motor yanması için gerekli havanın temizlenmesini sağlayan filtre ve muhafaza bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "air_filter",
+                    "part_type_tr": "Hava Filtresi",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "temiz hava akışı",
+                      "yanma verimi",
+                      "motor performansı",
+                      "toz filtreleme",
+                      "hava giriş kontrolü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "air_filter_box",
+                    "part_type_tr": "Hava Filtresi Kutusu",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "hava muhafazası",
+                      "filtre sabitleme",
+                      "hava akışı düzenleme",
+                      "motor emiş",
+                      "giriş sistemi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "intake_boot",
+                    "part_type_tr": "Emiş Hortumu",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "hava iletimi",
+                      "emme bağlantısı",
+                      "motor giriş hattı",
+                      "hava yönlendirme",
+                      "sistem bütünlüğü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "mass_air_sensor",
+                    "part_type_tr": "Hava Akış Sensörü",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "hava ölçümü",
+                      "yakıt ayarı",
+                      "motor verimi",
+                      "sensör verisi",
+                      "elektronik kontrol"
+                    ]
+                  },
+                  {
+                    "part_type_id": "throttle_body",
+                    "part_type_tr": "Gaz Kelebeği",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "hava kontrolü",
+                      "motor tepkisi",
+                      "gaz yönetimi",
+                      "emme sistemi",
+                      "performans ayarı"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "semantic_enforcement": {
+          "domain_mandatory_semantic_terms_min": 4,
+          "intent_policy": {
+            "search_intent_type": "mixed",
+            "transactional_requires": [
+              "uyum",
+              "montaj",
+              "kullanım"
+            ],
+            "informational_requires": [
+              "işlev",
+              "rol",
+              "sistem"
+            ],
+            "mixed_requires": [
+              "işlev",
+              "kullanım",
+              "sistem"
+            ]
+          },
+          "anti_generic_term_list_policy": {
+            "reject_if_contains_any": true,
+            "allow_if_contextual": false
+          }
+        }
+      },
+      {
+        "meta": {
+          "ontology_version": "1.4",
+          "language": "tr",
+          "use_case": "seo_content_engine",
+          "structure_type": "hierarchical_domain_subsystem_part",
+          "scalability": "enterprise_scale"
+        },
+        "domains": [
+          {
+            "domain_id": "fuel_air_management_systems",
+            "domain_tr": "Yakıt ve Hava Yönetimi Sistemleri",
+            "description_tr": "Motorun yanma verimini belirleyen yakıt depolama, iletim ve hava karışım yönetim bileşenlerini kapsar.",
+            "seo_focus": [
+              "yakıt sistemi",
+              "hava yakıt karışımı",
+              "yanma verimi",
+              "motor besleme"
+            ],
+            "subsystems": [
+              {
+                "subsystem_id": "fuel_supply_system",
+                "subsystem_tr": "Yakıt Besleme Sistemi",
+                "technical_scope": "Yakıtın depodan motora kontrollü şekilde iletilmesini sağlayan bileşenler.",
+                "part_types": [
+                  {
+                    "part_type_id": "fuel_tank",
+                    "part_type_tr": "Yakıt Deposu",
+                    "risk_level": "medium",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yakıt depolama",
+                      "gövde entegrasyonu",
+                      "yakıt güvenliği",
+                      "sızdırmaz yapı",
+                      "besleme başlangıcı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fuel_pump",
+                    "part_type_tr": "Yakıt Pompası",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yakıt basıncı",
+                      "enjeksiyon besleme",
+                      "motor performansı",
+                      "akış kontrolü",
+                      "yanma verimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fuel_filter",
+                    "part_type_tr": "Yakıt Filtresi",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yakıt temizleme",
+                      "partikül tutma",
+                      "enjektör koruma",
+                      "yakıt hattı",
+                      "motor sağlığı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fuel_hose",
+                    "part_type_tr": "Yakıt Hortumu",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yakıt iletimi",
+                      "basınç hattı",
+                      "sistem bağlantısı",
+                      "sızdırmazlık",
+                      "besleme hattı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fuel_cap",
+                    "part_type_tr": "Depo Kapağı",
+                    "risk_level": "low",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "yakıt güvenliği",
+                      "depo kapama",
+                      "sızdırmaz tasarım",
+                      "üst gövde parçası",
+                      "yakıt erişimi"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "fuel_injection_system",
+                "subsystem_tr": "Yakıt Enjeksiyon Sistemi",
+                "technical_scope": "Yakıtın silindire hassas oranlarda püskürtülmesini sağlayan elektronik ve mekanik bileşenler.",
+                "part_types": [
+                  {
+                    "part_type_id": "fuel_injector",
+                    "part_type_tr": "Enjektör",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yakıt püskürtme",
+                      "yanma kontrolü",
+                      "motor verimi",
+                      "hava yakıt oranı",
+                      "performans dengesi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fuel_rail",
+                    "part_type_tr": "Yakıt Rayı",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "yakıt dağıtımı",
+                      "basınç hattı",
+                      "enjeksiyon sistemi",
+                      "akış yönetimi",
+                      "motor besleme"
+                    ]
+                  },
+                  {
+                    "part_type_id": "map_sensor",
+                    "part_type_tr": "Manifold Basınç Sensörü",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "emme basıncı",
+                      "sensör verisi",
+                      "hava yakıt ayarı",
+                      "motor kontrolü",
+                      "elektronik denetim"
+                    ]
+                  },
+                  {
+                    "part_type_id": "oxygen_sensor",
+                    "part_type_tr": "Oksijen Sensörü",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "egzoz analizi",
+                      "hava yakıt dengesi",
+                      "yanma optimizasyonu",
+                      "emisyon kontrolü",
+                      "sensör geri bildirimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "fuel_pressure_regulator",
+                    "part_type_tr": "Yakıt Basınç Regülatörü",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "basınç dengesi",
+                      "enjeksiyon kararlılığı",
+                      "yakıt kontrolü",
+                      "motor performansı",
+                      "besleme yönetimi"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "intake_manifold_system",
+                "subsystem_tr": "Emme Manifoldu Sistemi",
+                "technical_scope": "Havanın silindirlere yönlendirilmesini sağlayan emme kanalı bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "intake_manifold",
+                    "part_type_tr": "Emme Manifoldu",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "hava dağıtımı",
+                      "emme kanalı",
+                      "motor verimi",
+                      "yanma hazırlığı",
+                      "hava yönlendirme"
+                    ]
+                  },
+                  {
+                    "part_type_id": "throttle_sensor",
+                    "part_type_tr": "Gaz Konum Sensörü",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "gaz açısı",
+                      "motor tepkisi",
+                      "sensör verisi",
+                      "hava kontrolü",
+                      "elektronik ayar"
+                    ]
+                  },
+                  {
+                    "part_type_id": "idle_control_valve",
+                    "part_type_tr": "Rölanti Kontrol Valfi",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "rölanti ayarı",
+                      "hava geçişi",
+                      "motor stabilitesi",
+                      "devir kontrolü",
+                      "emme sistemi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "intake_gasket",
+                    "part_type_tr": "Emme Manifold Contası",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "sızdırmazlık",
+                      "hava kaçak önleme",
+                      "motor verimi",
+                      "emme bağlantısı",
+                      "yanma dengesi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "intake_valve",
+                    "part_type_tr": "Emme Supabı",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "hava giriş kontrolü",
+                      "valf zamanlaması",
+                      "yanma hazırlığı",
+                      "motor performansı",
+                      "emme mekanizması"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "domain_id": "wheel_tire_systems",
+            "domain_tr": "Lastik ve Tekerlek Sistemleri",
+            "description_tr": "Yol ile temas sağlayan, sürüş stabilitesi ve yol tutuş performansını belirleyen tekerlek ve lastik bileşenlerini kapsar.",
+            "seo_focus": [
+              "yol tutuş",
+              "teker stabilitesi",
+              "lastik performansı",
+              "denge kontrolü"
+            ],
+            "subsystems": [
+              {
+                "subsystem_id": "wheel_assembly",
+                "subsystem_tr": "Jant ve Göbek Grubu",
+                "technical_scope": "Tekerleğin dönmesini sağlayan jant, göbek ve bağlantı bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "front_wheel",
+                    "part_type_tr": "Ön Jant",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "ön teker dönüşü",
+                      "denge merkezi",
+                      "fren entegrasyonu",
+                      "yol teması",
+                      "sürüş stabilitesi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "rear_wheel",
+                    "part_type_tr": "Arka Jant",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "arka teker tahrik",
+                      "zincir uyumu",
+                      "denge aktarımı",
+                      "yol tutuş",
+                      "güç iletimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "wheel_hub",
+                    "part_type_tr": "Teker Göbeği",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "dönüş merkezi",
+                      "aks bağlantısı",
+                      "fren montajı",
+                      "mekanik stabilite",
+                      "teker entegrasyonu"
+                    ]
+                  },
+                  {
+                    "part_type_id": "wheel_bearing",
+                    "part_type_tr": "Teker Rulmanı",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "akıcı dönüş",
+                      "sürtünme azaltma",
+                      "teker dengesi",
+                      "mekanik akış",
+                      "titreşim kontrolü"
+                    ]
+                  },
+                  {
+                    "part_type_id": "wheel_spacer",
+                    "part_type_tr": "Teker Burcu",
+                    "risk_level": "medium",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "aks hizalama",
+                      "teker konumlandırma",
+                      "denge ayarı",
+                      "mekanik bağlantı",
+                      "montaj desteği"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "tire_system",
+                "subsystem_tr": "Lastik Sistemi",
+                "technical_scope": "Yol ile doğrudan temas sağlayan kauçuk bazlı dış yüzey bileşenleri.",
+                "part_types": [
+                  {
+                    "part_type_id": "front_tire",
+                    "part_type_tr": "Ön Lastik",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "yol tutuş",
+                      "viraj stabilitesi",
+                      "ön fren dengesi",
+                      "zemin teması",
+                      "sürüş güvenliği"
+                    ]
+                  },
+                  {
+                    "part_type_id": "rear_tire",
+                    "part_type_tr": "Arka Lastik",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "çekiş performansı",
+                      "güç aktarımı",
+                      "arka yol teması",
+                      "denge kontrolü",
+                      "sürüş verimi"
+                    ]
+                  },
+                  {
+                    "part_type_id": "inner_tube",
+                    "part_type_tr": "İç Lastik",
+                    "risk_level": "medium",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "hava basıncı",
+                      "lastik yapısı",
+                      "sızdırmazlık",
+                      "teker stabilitesi",
+                      "yol uyumu"
+                    ]
+                  },
+                  {
+                    "part_type_id": "valve_stem",
+                    "part_type_tr": "Sibop",
+                    "risk_level": "low",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "hava dolumu",
+                      "basınç kontrolü",
+                      "lastik valfi",
+                      "hava sızdırmazlık",
+                      "teker bakım"
+                    ]
+                  },
+                  {
+                    "part_type_id": "tire_pressure_sensor",
+                    "part_type_tr": "Lastik Basınç Sensörü",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "basınç izleme",
+                      "denge kontrolü",
+                      "güvenli sürüş",
+                      "sensör verisi",
+                      "lastik sağlığı"
+                    ]
+                  }
+                ]
+              },
+              {
+                "subsystem_id": "brake_wheel_interface",
+                "subsystem_tr": "Teker-Fren Arayüzü",
+                "technical_scope": "Tekerlek ile fren sistemi arasındaki bağlantı elemanları.",
+                "part_types": [
+                  {
+                    "part_type_id": "brake_disc_bolt",
+                    "part_type_tr": "Disk Civatası",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "disk sabitleme",
+                      "fren montajı",
+                      "yük dayanımı",
+                      "teker entegrasyonu",
+                      "güvenlik bağlantısı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "abs_ring",
+                    "part_type_tr": "ABS Halkası",
+                    "risk_level": "high",
+                    "content_depth": "normal",
+                    "seo_semantic_cluster": [
+                      "sensör tetikleme",
+                      "teker dönüş algılama",
+                      "fren kontrolü",
+                      "elektronik denge",
+                      "güvenli sürüş"
+                    ]
+                  },
+                  {
+                    "part_type_id": "axle_shaft",
+                    "part_type_tr": "Aks Mili",
+                    "risk_level": "high",
+                    "content_depth": "extended",
+                    "seo_semantic_cluster": [
+                      "teker sabitleme",
+                      "yük aktarımı",
+                      "denge merkezi",
+                      "mekanik stabilite",
+                      "dönüş ekseni"
+                    ]
+                  },
+                  {
+                    "part_type_id": "axle_nut",
+                    "part_type_tr": "Aks Somunu",
+                    "risk_level": "medium",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "aks sabitleme",
+                      "montaj bağlantısı",
+                      "teker güvenliği",
+                      "mekanik tutuş",
+                      "bağlantı elemanı"
+                    ]
+                  },
+                  {
+                    "part_type_id": "wheel_weight",
+                    "part_type_tr": "Balans Ağırlığı",
+                    "risk_level": "medium",
+                    "content_depth": "light",
+                    "seo_semantic_cluster": [
+                      "denge ayarı",
+                      "titreşim azaltma",
+                      "teker balansı",
+                      "sürüş konforu",
+                      "stabilite optimizasyonu"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "semantic_enforcement": {
+          "domain_mandatory_semantic_terms_min": 4,
+          "intent_policy": {
+            "search_intent_type": "mixed",
+            "transactional_requires": [
+              "uyum",
+              "montaj",
+              "kullanım"
+            ],
+            "informational_requires": [
+              "işlev",
+              "rol",
+              "sistem"
+            ],
+            "mixed_requires": [
+              "işlev",
+              "kullanım",
+              "sistem"
+            ]
+          },
+          "anti_generic_term_list_policy": {
+            "reject_if_contains_any": true,
+            "allow_if_contextual": false
+          }
+        }
+      }
+    ],
+    "semantic_enforcement_defaults": {
+      "min_word_count_by_depth": {
+        "extended": 260,
+        "normal": 200,
+        "light": 160,
+        "short": 120
+      },
+      "max_word_count_soft": 520,
+      "required_global_terms": [
+        "motosiklet",
+        "kullanım",
+        "sürüş"
+      ],
+      "forbidden_numeric": true,
+      "forbidden_materials": true,
+      "forbidden_measurements": true,
+      "forbidden_superlatives": true,
+      "forbidden_foreign_language": true,
+      "max_repeat_ratio": 0.08,
+      "avoid_keyword_stuffing": true
+    },
+    "anti_generic_term_list": [
+      "%100 uyumlu",
+      "orijinal",
+      "en uygun fiyat",
+      "kampanya",
+      "indirim",
+      "stoklarla sınırlı",
+      "kaçırma",
+      "mükemmel performans",
+      "üstün kalite",
+      "en çok tercih edilen",
+      "en avantajlı",
+      "fırsat ürünü",
+      "şimdi satın al",
+      "özel teklif",
+      "efsane kalite",
+      "benzersiz fırsat",
+      "kaçırılmayacak",
+      "zirve kalite",
+      "üst segment",
+      "en ideal seçim",
+      "en iyi çözüm",
+      "fırsat kaçmaz",
+      "limitli üretim",
+      "sınırlı stok",
+      "mutlak kalite",
+      "en güçlü performans",
+      "en sağlam yapı",
+      "harika uyum",
+      "en doğru tercih",
+      "kalite garantisi",
+      "tam uyumlu",
+      "yüksek dayanıklılık",
+      "güçlü performans",
+      "sorunsuz kullanım",
+      "en kaliteli ürün",
+      "en uygun seçenek",
+      "özel seri",
+      "özel üretim",
+      "performans canavarı",
+      "üstün performans",
+      "en akıllı seçim",
+      "eşsiz kalite",
+      "en verimli çözüm",
+      "sınırsız performans",
+      "kalite standardı",
+      "en prestijli",
+      "premium sınıf",
+      "en güvenilir",
+      "harika kalite",
+      "pazarlama_ifadesi_49"
+    ]
+  }
