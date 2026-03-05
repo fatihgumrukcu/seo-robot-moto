@@ -1,6 +1,7 @@
 from src.llm import generate_text
 from src.prompt_builder import build_prompt
 from src.validator import validate, word_count
+from src.semantic_constraints import enforce_semantic_terms
 from src.config import MIN_WORDS, MAX_WORDS
 
 
@@ -42,6 +43,12 @@ def generate_product_description(part: dict):
     base_prompt = build_prompt(part_name, part_data, part)
 
     text = generate_text(base_prompt)
+    semantic_terms = part_data.get("seo_semantic_cluster", [])
+
+    missing_terms = enforce_semantic_terms(text, semantic_terms)
+
+    if missing_terms:
+        print("Eksik semantic terimler:", missing_terms)
 
     is_valid, reason = validate(text)
 

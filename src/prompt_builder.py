@@ -1,6 +1,8 @@
 def build_prompt(part_name: str, data: dict, part: dict) -> str:
 
-    semantic_terms = ", ".join(data.get("seo_semantic_cluster", []))
+    semantic_terms = data.get("seo_semantic_cluster", [])
+
+    semantic_list = "\n".join([f"- {term}" for term in semantic_terms])
 
     return f"""
 Aşağıdaki motosiklet parçası için teknik ve SEO uyumlu bir açıklama yaz.
@@ -9,8 +11,9 @@ Parça: {part_name}
 Sistem: {part['system']}
 Domain: {part['domain']}
 
-SEO Semantik Terimler:
-{semantic_terms}
+Metin içinde aşağıdaki SEO terimlerini doğal ve anlamlı şekilde kullan:
+
+{semantic_list}
 
 Yazım Planı:
 1. Parçanın motosiklet üzerindeki genel rolünü açıkla
@@ -20,6 +23,7 @@ Yazım Planı:
 
 ZORUNLU KURALLAR:
 
+- Metin içinde yukarıdaki SEO terimlerinin tamamını kullan
 - 150 ile 220 kelime arasında yaz
 - Türkçe yaz
 - Rakam kullanma
